@@ -12,7 +12,7 @@
     "import-data": "npm run import-listings && npm run import-events"
   },
   "dependencies": {
-    "next": "16.4.3",
+    "next": "^16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
@@ -23,7 +23,7 @@
     "@types/react-dom": "^19",
     "csv-parse": "^7.0.3",
     "eslint": "^9",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^5"
